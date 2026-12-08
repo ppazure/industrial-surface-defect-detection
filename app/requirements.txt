@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+segmentation-models-pytorch
+huggingface_hub
+streamlit
+numpy
+pandas
+pillow
