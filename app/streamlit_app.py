@@ -17,7 +17,7 @@ from model import CLASSES, IMAGE_HEIGHT, IMAGE_WIDTH, build_model, predict_proba
 # ----------------------------------------------------------
 # CHANGE THIS to your Hugging Face model repository: "username/repo-name"
 # ----------------------------------------------------------
-HF_MODEL_REPO = "YOUR-HF-USERNAME/surfaceguard-defect-segmentation"
+HF_MODEL_REPO = "24f1002525/SurfaceGuard-defect-segmentation"
 
 APP_FOLDER = os.path.dirname(os.path.abspath(__file__))
 MODEL_CHOICES = {
